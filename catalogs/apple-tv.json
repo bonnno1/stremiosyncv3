@@ -55,11 +55,6 @@
     "type": "tv"
   },
   {
-    "title": "The Dynasty: UConn Huskies",
-    "imdb_id": "tt37442772",
-    "type": "tv"
-  },
-  {
     "title": "The Oprah Conversation",
     "imdb_id": "tt10171532",
     "type": "tv"
@@ -97,6 +92,11 @@
   {
     "title": "Mr. Scorsese",
     "imdb_id": "tt36998986",
+    "type": "tv"
+  },
+  {
+    "title": "Slow Horses",
+    "imdb_id": "tt5875444",
     "type": "tv"
   }
 ]

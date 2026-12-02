@@ -1,17 +1,7 @@
 [
   {
-    "title": "The Gilded Age",
-    "imdb_id": "tt4406178",
-    "type": "tv"
-  },
-  {
     "title": "The Rookie",
     "imdb_id": "tt7587890",
-    "type": "tv"
-  },
-  {
-    "title": "New Girl",
-    "imdb_id": "tt1826940",
     "type": "tv"
   },
   {
@@ -20,28 +10,8 @@
     "type": "tv"
   },
   {
-    "title": "Black Mirror",
-    "imdb_id": "tt2085059",
-    "type": "tv"
-  },
-  {
-    "title": "Slow Horses",
-    "imdb_id": "tt5875444",
-    "type": "tv"
-  },
-  {
     "title": "MobLand",
     "imdb_id": "tt31510819",
-    "type": "tv"
-  },
-  {
-    "title": "The Lord of the Rings: The Rings of Power",
-    "imdb_id": "tt7631058",
-    "type": "tv"
-  },
-  {
-    "title": "Two and a Half Men",
-    "imdb_id": "tt0369179",
     "type": "tv"
   },
   {
@@ -50,43 +20,8 @@
     "type": "tv"
   },
   {
-    "title": "Doctor Who",
-    "imdb_id": "tt0436992",
-    "type": "tv"
-  },
-  {
-    "title": "The Queen of Flow",
-    "imdb_id": "tt8560918",
-    "type": "tv"
-  },
-  {
-    "title": "Eureka",
-    "imdb_id": "tt0796264",
-    "type": "tv"
-  },
-  {
-    "title": "How I Met Your Mother",
-    "imdb_id": "tt0460649",
-    "type": "tv"
-  },
-  {
-    "title": "Modern Family",
-    "imdb_id": "tt1442437",
-    "type": "tv"
-  },
-  {
-    "title": "Ozark",
-    "imdb_id": "tt5071412",
-    "type": "tv"
-  },
-  {
-    "title": "American Horror Story",
-    "imdb_id": "tt1844624",
-    "type": "tv"
-  },
-  {
-    "title": "Friends",
-    "imdb_id": "tt0108778",
+    "title": "Slow Horses",
+    "imdb_id": "tt5875444",
     "type": "tv"
   },
   {
@@ -95,8 +30,73 @@
     "type": "tv"
   },
   {
+    "title": "Doctor Who",
+    "imdb_id": "tt0436992",
+    "type": "tv"
+  },
+  {
+    "title": "Two and a Half Men",
+    "imdb_id": "tt0369179",
+    "type": "tv"
+  },
+  {
+    "title": "Modern Family",
+    "imdb_id": "tt1442437",
+    "type": "tv"
+  },
+  {
+    "title": "The Gilded Age",
+    "imdb_id": "tt4406178",
+    "type": "tv"
+  },
+  {
+    "title": "How I Met Your Mother",
+    "imdb_id": "tt0460649",
+    "type": "tv"
+  },
+  {
+    "title": "The Bear",
+    "imdb_id": "tt14452776",
+    "type": "tv"
+  },
+  {
+    "title": "Black Mirror",
+    "imdb_id": "tt2085059",
+    "type": "tv"
+  },
+  {
+    "title": "The Queen of Flow",
+    "imdb_id": "tt8560918",
+    "type": "tv"
+  },
+  {
+    "title": "American Horror Story",
+    "imdb_id": "tt1844624",
+    "type": "tv"
+  },
+  {
     "title": "The Office",
     "imdb_id": "tt0386676",
+    "type": "tv"
+  },
+  {
+    "title": "The Voice",
+    "imdb_id": "tt1839337",
+    "type": "tv"
+  },
+  {
+    "title": "New Girl",
+    "imdb_id": "tt1826940",
+    "type": "tv"
+  },
+  {
+    "title": "It's Always Sunny in Philadelphia",
+    "imdb_id": "tt0472954",
+    "type": "tv"
+  },
+  {
+    "title": "Friends",
+    "imdb_id": "tt0108778",
     "type": "tv"
   }
 ]
