@@ -1,5 +1,10 @@
 [
   {
+    "title": "A Vingan\u00e7a da Bruxa",
+    "imdb_id": "tt38353247",
+    "type": "movie"
+  },
+  {
     "title": "La Sicaria Del Gobierno",
     "imdb_id": "tt45401235",
     "type": "movie"
@@ -20,8 +25,18 @@
     "type": "movie"
   },
   {
+    "title": "Where We Paused",
+    "imdb_id": "tt46668497",
+    "type": "movie"
+  },
+  {
     "title": "We have the facts and we're shouting yes.",
     "imdb_id": "tt52777685",
+    "type": "movie"
+  },
+  {
+    "title": "Advocacy Club",
+    "imdb_id": "tt36517487",
     "type": "movie"
   },
   {
@@ -30,8 +45,8 @@
     "type": "movie"
   },
   {
-    "title": "Arbiter",
-    "imdb_id": "tt43728599",
+    "title": "Summer of JENNIE 2026",
+    "imdb_id": "tt53660481",
     "type": "movie"
   }
 ]
