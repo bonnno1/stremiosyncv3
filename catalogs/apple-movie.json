@@ -1,5 +1,10 @@
 [
   {
+    "title": "496",
+    "imdb_id": "tt53841574",
+    "type": "movie"
+  },
+  {
     "title": "A Vingan\u00e7a da Bruxa",
     "imdb_id": "tt38353247",
     "type": "movie"
@@ -42,11 +47,6 @@
   {
     "title": "Far For Enhver Pris",
     "imdb_id": "tt53159274",
-    "type": "movie"
-  },
-  {
-    "title": "Summer of JENNIE 2026",
-    "imdb_id": "tt53660481",
     "type": "movie"
   }
 ]

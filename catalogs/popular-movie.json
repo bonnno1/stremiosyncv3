@@ -15,11 +15,6 @@
     "type": "movie"
   },
   {
-    "title": "Recep Ivedik 8 - Part 1: On Tab",
-    "imdb_id": "tt49892305",
-    "type": "movie"
-  },
-  {
     "title": "Proxies",
     "imdb_id": "tt38973703",
     "type": "movie"
@@ -27,6 +22,11 @@
   {
     "title": "Ray Gunn",
     "imdb_id": "tt18270542",
+    "type": "movie"
+  },
+  {
+    "title": "Recep Ivedik 8 - Part 1: On Tab",
+    "imdb_id": "tt49892305",
     "type": "movie"
   },
   {
@@ -65,18 +65,8 @@
     "type": "movie"
   },
   {
-    "title": "Clayface",
-    "imdb_id": "tt34890576",
-    "type": "movie"
-  },
-  {
     "title": "War of the Worlds",
     "imdb_id": "tt13186306",
-    "type": "movie"
-  },
-  {
-    "title": "I Play Rocky",
-    "imdb_id": "tt11995650",
     "type": "movie"
   },
   {
@@ -85,8 +75,18 @@
     "type": "movie"
   },
   {
-    "title": "Bad Day",
-    "imdb_id": "tt37593192",
+    "title": "Clayface",
+    "imdb_id": "tt34890576",
+    "type": "movie"
+  },
+  {
+    "title": "I Play Rocky",
+    "imdb_id": "tt11995650",
+    "type": "movie"
+  },
+  {
+    "title": "The Cat in the Hat",
+    "imdb_id": "tt2321555",
     "type": "movie"
   },
   {
