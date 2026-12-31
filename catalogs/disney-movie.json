@@ -1,5 +1,10 @@
 [
   {
+    "title": "Enter the Power Surge",
+    "imdb_id": "tt18290544",
+    "type": "movie"
+  },
+  {
     "title": "BORN IN THE HOUSE OF GOD",
     "imdb_id": "tt54229861",
     "type": "movie"
@@ -12,16 +17,6 @@
   {
     "title": "infused",
     "imdb_id": "tt54157680",
-    "type": "movie"
-  },
-  {
-    "title": "Mem\u00f3rias na Varanda",
-    "imdb_id": "tt42354109",
-    "type": "movie"
-  },
-  {
-    "title": "Thalassa",
-    "imdb_id": "tt31216083",
     "type": "movie"
   }
 ]
